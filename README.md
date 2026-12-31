@@ -12,6 +12,7 @@
 
 ```bash
 npm install
+npm run convert   # สร้างรายชื่อครั้งแรก
 ```
 
 ## รัน
@@ -21,7 +22,7 @@ npm install
 | `npm run dev` | รันในเครื่องที่ http://localhost:3000 แก้โค้ดหรือรายชื่อแล้วอัปเดตเอง |
 | `npm run public` | build แล้วเปิดลิงก์ให้คนข้างนอกเข้าได้ |
 | `npm run build` แล้ว `npm start` | รันแบบ production ในเครื่อง |
-| `npm run convert` | แปลง Excel เป็น JSON อย่างเดียว |
+| `npm run convert` | แปลง Excel เป็น JSON (`build` และ `public` ไม่แปลงให้) |
 
 กด `Ctrl+C` เพื่อหยุด
 
@@ -29,10 +30,10 @@ npm install
 
 แก้ไฟล์ `listName.xlsx` ใช้ชีตแรก คอลัมน์แรก โดยแถวแรกเป็นหัวตาราง
 
-ระบบจะแปลงเป็น `public/listName.json` ให้ ไม่ต้องแก้ไฟล์ JSON เอง
+หน้าเว็บอ่านจาก `public/listName.json` ซึ่งสร้างจาก Excel ไม่ต้องแก้ไฟล์ JSON เอง
 
 - `npm run dev`: เซฟ Excel แล้วหน้าเว็บโหลดใหม่เอง ถ้าเริ่มสุ่มไปแล้วให้กด "รีโหลดรายชื่อ" (ผลที่สุ่มไว้จะถูกล้าง)
-- `npm run public`: ต้องหยุดแล้วรันใหม่
+- `npm run build` / `npm run public`: ต้องรัน `npm run convert` ก่อน ถ้ากำลังรันอยู่ให้หยุดแล้วรันใหม่
 
 ## วิธีเล่น
 

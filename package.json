@@ -5,7 +5,6 @@
     "start": "next start",
     "convert": "node convert.js",
     "dev": "node convert.js --watch & next dev",
-    "prebuild": "npm run convert",
     "build": "next build",
     "public": "npm run build && { next start -p 3100 & npx --yes cloudflared tunnel --url http://localhost:3100 2>&1 | grep --line-buffered -oE 'https://[a-z0-9]+(-[a-z0-9]+)+\\.trycloudflare\\.com|.* ERR .*'; kill $!; }"
   },
