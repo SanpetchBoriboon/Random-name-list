@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+/* ข้อความทั่วไป ปุ่ม และรายชื่อ ใช้ 20px */
+@theme {
+    --text-xs: 20px;
+    --text-sm: 20px;
+    --text-base: 20px;
+}
+
+body {
+    font-size: 20px;
+}
